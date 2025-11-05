@@ -43,7 +43,7 @@ import ContactoComponente from './components/ContactoComponente.vue'
 .portfolio {
   width: 100vw;
   min-height: 100vh;
-  background-color: #1a1a1a;
+  background-color: #382b44;
   color: #cccccc;
   margin: 0;
   padding: 0;

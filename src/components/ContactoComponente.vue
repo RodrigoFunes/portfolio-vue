@@ -78,7 +78,7 @@ const contactos = ref([
 
 .contacto-item {
   padding: 1.5rem;
-  background-color: #1a1a1a;
+  background-color: #5f5a5a;
   border-radius: 12px;
   border-left: 4px solid var(--accent-color);
   transition: all 0.3s ease;
@@ -177,7 +177,6 @@ const contactos = ref([
   }
 }
 
-/* Animación de entrada */
 .contacto-item {
   animation: slideInUp 0.6s ease-out;
 }

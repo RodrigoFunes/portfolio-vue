@@ -89,7 +89,7 @@
   }
 }
 
-/* Animación adicional para movimiento más fluido */
+
 .blob-1 {
   animation: lava-flow 12s ease-in-out infinite;
 }
@@ -110,7 +110,7 @@
   animation: lava-flow 11s ease-in-out infinite;
 }
 
-/* Efecto de pulsación */
+
 @keyframes pulse {
   0%, 100% {
     opacity: 0.6;
